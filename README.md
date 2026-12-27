@@ -1,49 +1,71 @@
+<div align="center">
+
+<img src="docs/screenshot.png" alt="Cheapino Trainer: a split 36-key keyboard on screen with the first typing exercise below it" width="880">
+
 # Cheapino Trainer
 
-A progressive web app for learning to type on a [Cheapino](https://github.com/tompi/cheapino) 36-key split keyboard.
+**Learn to type on a 36-key split keyboard, one stage at a time.**
 
-**Try it now:** [arnlaugsson.github.io/cheapino-trainer](https://arnlaugsson.github.io/cheapino-trainer/)
+Switching to a split keyboard is disorienting: column stagger, thumb keys and layers all
+arrive at once. This trainer for the [Cheapino](https://github.com/tompi/cheapino) breaks
+the learning curve into eight short stages.
 
-## What is this?
+![React](https://img.shields.io/badge/React-19-3fbf86?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-6e8ff0?style=flat-square)
+![Runs in the browser](https://img.shields.io/badge/runs%20in-the%20browser-6e8ff0?style=flat-square)
+![No account needed](https://img.shields.io/badge/account-not%20needed-3fbf86?style=flat-square)
 
-Switching to a split keyboard is disorienting — column stagger, thumb keys, and layers are all new concepts at once. This app breaks the learning curve into 7 progressive stages:
+### [Start training →](https://arnlaugsson.github.io/cheapino-trainer/)
 
-1. **Home Position** — Find your resting fingers on the split layout
-2. **All Letters** — Full QWERTY on the base layer
-3. **Modifiers** — Shift via home-row mods, capitals and CamelCase
-4. **Numbers** — Hold Space to activate the number layer
-5. **Symbols** — Hold Tab for brackets, operators, and special characters
-6. **Navigation** — Hold Enter for arrow keys, Home, End, Page Up/Down
-7. **Full Integration** — Mixed exercises combining all layers
+</div>
 
-Each stage has WPM and accuracy thresholds. Hit them and the next stage unlocks. Progress is saved in your browser's localStorage.
+---
 
-## Features
+## The stages
 
-- Interactive SVG keyboard visualizer with column-stagger layout
-- Layer tabs to browse what each layer produces
-- Character-by-character typing validation with WPM and accuracy tracking
-- Navigation key training with keydown sequence exercises
-- No account needed — everything runs locally in your browser
+| | Stage | What you practise |
+| --- | --- | --- |
+| 1 | **Home Position** | Finding your resting fingers on the split layout |
+| 2 | **All Letters** | Full QWERTY on the base layer |
+| 3 | **Modifiers** | Shift, capitals and CamelCase |
+| 4 | **Numbers** | Digits, dates and addresses |
+| 5 | **Symbols** | Brackets, operators and code snippets |
+| 6 | **Navigation** | Arrow keys, Home, End, Page Up and Page Down |
+| 7 | **Full Integration** | Prose, code and terminal commands across all layers |
+| 8 | **Function Keys** | F1 to F12, on layouts with a function layer |
 
-## Configure your keyboard
+Each stage has an accuracy target, and most have a speed target too. Hit them and the next
+stage unlocks. Your progress is saved in your browser.
 
-The Cheapino uses [QMK](https://qmk.fm/) firmware and can be configured with [Vial](https://get.vial.today/) — a GUI tool that lets you remap keys, set up layers, and configure home-row mods in real time without reflashing.
+## What's in it
 
-1. Download Vial from [get.vial.today](https://get.vial.today/)
-2. Plug in your Cheapino and open Vial
-3. Customize your layout to match the default keymap used by this trainer, or edit `src/data/layout.ts` to match your own
+- **An on-screen keyboard** with the Cheapino's column stagger, and a tab for each layer
+- **Two layouts:** Peter Xjang's [36-key layout](https://peterxjang.com/blog/designing-a-36-key-custom-keyboard-layout.html)
+  and the original Cheapino one. The exercises tell you which thumb key to hold for each.
+- **Live feedback** on every character, with words per minute and accuracy
+- **A falling-words game** for when you want a break from the exercises
+
+## Match your keyboard
+
+The trainer checks the characters your keyboard produces, so your keymap should match the
+layout you pick. The Cheapino runs [QMK](https://qmk.fm/) firmware, and you can remap it
+with [Vial](https://get.vial.today/) without reflashing:
+
+1. Download Vial and plug in your Cheapino.
+2. Set your keys to match one of the trainer's layouts.
+3. Prefer your own layout? Add it to `src/data/layouts.ts`.
 
 ## Development
 
-```bash
+```sh
 pnpm install
 pnpm dev          # http://localhost:5173
-pnpm test:run     # Run tests once
-pnpm build        # Production build
+pnpm test:run     # run the tests once
+pnpm build        # production build
 ```
 
-Built with Vite + React + TypeScript + Tailwind CSS v4.
+Built with React, TypeScript, Vite and Tailwind CSS. Every push to `main` deploys to
+GitHub Pages.
 
 ## License
 
