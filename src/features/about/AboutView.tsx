@@ -58,7 +58,7 @@ export function AboutView() {
         </h3>
         <p className="text-on-surface-variant leading-relaxed mb-4">
           Switching to a split keyboard is disorienting — column stagger, thumb keys, and
-          layers are all new concepts at once. This app breaks the learning curve into 7
+          layers are all new concepts at once. This app breaks the learning curve into 8
           progressive stages, from finding your home row to full integration across all layers.
         </p>
         <p className="text-on-surface-variant leading-relaxed">

@@ -69,4 +69,4 @@ GitHub Pages.
 
 ## License
 
-MIT
+[MIT](LICENSE)
